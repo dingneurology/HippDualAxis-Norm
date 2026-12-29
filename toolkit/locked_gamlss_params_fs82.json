@@ -1,0 +1,466 @@
+{
+  "metadata": {
+    "name": "HippDualAxis-Norm (FreeSurfer v8.2.0 Aβ-negative Dual-Axis Hippocampal Normative Reference)",
+    "version": "1.0.0",
+    "freesurfer_version": "8.2.0 (cross-sectional recon-all + segmentHA_T1.sh)",
+    "reference_cohorts": ["ADNI", "MCSA", "HABS-HD"],
+    "n_reference_abeta_neg_cn": 3157,
+    "age_range_years": [30, 96],
+    "spline_knots_years": [55, 70, 80],
+    "spline_boundary_years": [30, 96]
+  },
+  "etiv_standardization": {
+    "mean_mm3": 1537578.47450564,
+    "sd_mm3": 162953.05307229
+  },
+  "mahalanobis_7roi": {
+    "rois": ["CA1_Sub_head", "CA1_Sub_body", "Presubiculum_head", "Presubiculum_body", "CA4_DG_head", "CA4_DG_body", "Hippocampal_tail"],
+    "mu_z": [-0.00019341, -0.00042812, -0.00008612, 0.00016267, -0.00002042, -0.00023035, -0.00037709],
+    "cov_z": [
+      [1.00061497, 0.5182356, 0.68727914, 0.4164283, 0.7115339, 0.51927881, 0.40717297],
+      [0.5182356, 1.00032161, 0.3108797, 0.36159158, 0.56342858, 0.77378951, 0.67452759],
+      [0.68727914, 0.3108797, 1.00031682, 0.54364866, 0.35965626, 0.28147769, 0.26120535],
+      [0.4164283, 0.36159158, 0.54364866, 1.00025683, 0.13897698, 0.25687524, 0.41100989],
+      [0.7115339, 0.56342858, 0.35965626, 0.13897698, 1.00041209, 0.61516605, 0.36112222],
+      [0.51927881, 0.77378951, 0.28147769, 0.25687524, 0.61516605, 1.00027831, 0.64486411],
+      [0.40717297, 0.67452759, 0.26120535, 0.41100989, 0.36112222, 0.64486411, 1.00030457]
+    ],
+    "inv_cov_z": [
+      [3.72392547, -0.09405687, -1.64912325, -0.26236542, -1.85991343, -0.04934531, -0.21070198],
+      [-0.09405687, 3.09291219, 0.08448246, -0.34980294, -0.45821229, -1.47351329, -0.81031872],
+      [-1.64912325, 0.08448246, 2.34606279, -0.74206888, 0.31236102, 0.00700049, 0.18931364],
+      [-0.26236542, -0.34980294, -0.74206888, 1.71343467, 0.46370507, 0.18203856, -0.45233297],
+      [-1.85991343, -0.45821229, 0.31236102, 0.46370507, 2.7820865, -0.7910749, 0.29957688],
+      [-0.04934531, -1.47351329, 0.00700049, 0.18203856, -0.7910749, 3.10538135, -0.77926769],
+      [-0.21070198, -0.81031872, 0.18931364, -0.45233297, 0.29957688, -0.77926769, 2.16251734]
+    ]
+  },
+  "frozen_dualaxis_ridge_cox": [
+    {
+      "feature": "z_Whole_head",
+      "dev_mean": -0.07574,
+      "dev_sd": 1.06383,
+      "frozen_ridge_beta": -0.22274,
+      "n_train_cn": 4187,
+      "events_train_cn": 653
+    },
+    {
+      "feature": "z_Whole_body",
+      "dev_mean": -0.12654,
+      "dev_sd": 1.08758,
+      "frozen_ridge_beta": -0.28043,
+      "n_train_cn": 4187,
+      "events_train_cn": 653
+    },
+    {
+      "feature": "z_Hippocampal_tail",
+      "dev_mean": -0.10745,
+      "dev_sd": 1.00501,
+      "frozen_ridge_beta": 0.0391,
+      "n_train_cn": 4187,
+      "events_train_cn": 653
+    },
+    {
+      "feature": "z_CA1_Sub_head",
+      "dev_mean": -0.04581,
+      "dev_sd": 1.05729,
+      "frozen_ridge_beta": 0.08159,
+      "n_train_cn": 4187,
+      "events_train_cn": 653
+    },
+    {
+      "feature": "z_CA1_Sub_body",
+      "dev_mean": -0.09488,
+      "dev_sd": 1.06018,
+      "frozen_ridge_beta": 0.04397,
+      "n_train_cn": 4187,
+      "events_train_cn": 653
+    },
+    {
+      "feature": "z_Presubiculum_head",
+      "dev_mean": -0.06775,
+      "dev_sd": 1.05523,
+      "frozen_ridge_beta": -0.17867,
+      "n_train_cn": 4187,
+      "events_train_cn": 653
+    },
+    {
+      "feature": "z_Presubiculum_body",
+      "dev_mean": -0.11731,
+      "dev_sd": 1.06186,
+      "frozen_ridge_beta": -0.03535,
+      "n_train_cn": 4187,
+      "events_train_cn": 653
+    },
+    {
+      "feature": "z_CA4_DG_head",
+      "dev_mean": -0.01315,
+      "dev_sd": 1.0607,
+      "frozen_ridge_beta": 0.00292,
+      "n_train_cn": 4187,
+      "events_train_cn": 653
+    },
+    {
+      "feature": "z_CA4_DG_body",
+      "dev_mean": -0.08722,
+      "dev_sd": 1.05424,
+      "frozen_ridge_beta": 0.15508,
+      "n_train_cn": 4187,
+      "events_train_cn": 653
+    },
+    {
+      "feature": "dZ_CA1SubHead_minus_Tail",
+      "dev_mean": 0.06164,
+      "dev_sd": 1.0906,
+      "frozen_ridge_beta": 0.03752,
+      "n_train_cn": 4187,
+      "events_train_cn": 653
+    },
+    {
+      "feature": "D_z_7mod",
+      "dev_mean": 2.59959,
+      "dev_sd": 0.77331,
+      "frozen_ridge_beta": 0.09253,
+      "n_train_cn": 4187,
+      "events_train_cn": 653
+    }
+  ],
+  "roi_models": {
+    "Whole_hippocampus": {
+      "roi": "Whole_hippocampus",
+      "family": "GG",
+      "mu_link": "log",
+      "sigma_link": "log",
+      "rhs_mu": "age_b1 + age_b2 + age_b3 + age_b4 + female + eTIV_z",
+      "beta_mu": {
+        "(Intercept)": 8.23445075,
+        "age_b1": -0.07710061,
+        "age_b2": -0.19898718,
+        "age_b3": -0.2583166,
+        "age_b4": -0.28059914,
+        "female": 0.01311416,
+        "eTIV_z": 0.06986392
+      },
+      "beta_sigma": {
+        "(Intercept)": -2.53156935,
+        "age_lin": 0.01822368,
+        "female": -0.04301989
+      },
+      "nu": -0.3507726,
+      "tau": "NA",
+      "n_train": 3157
+    },
+    "Whole_head": {
+      "roi": "Whole_head",
+      "family": "BCT",
+      "mu_link": "identity",
+      "sigma_link": "log",
+      "rhs_mu": "age_b1 + age_b2 + age_b3 + age_b4 + female + eTIV_z",
+      "beta_mu": {
+        "(Intercept)": 1833.31765695,
+        "age_b1": -95.31188312,
+        "age_b2": -269.87276963,
+        "age_b3": -362.42513577,
+        "age_b4": -362.91907026,
+        "female": 10.5317897,
+        "eTIV_z": 138.34429506
+      },
+      "beta_sigma": {
+        "(Intercept)": -2.54370552,
+        "age_lin": 0.04224717,
+        "female": -0.04533571
+      },
+      "nu": 0.46668186,
+      "tau": 20.50272472,
+      "n_train": 3157
+    },
+    "Whole_body": {
+      "roi": "Whole_body",
+      "family": "GG",
+      "mu_link": "log",
+      "sigma_link": "log",
+      "rhs_mu": "age_b1 + age_b2 + age_b3 + age_b4 + female + eTIV_z",
+      "beta_mu": {
+        "(Intercept)": 7.16544039,
+        "age_b1": -0.09271439,
+        "age_b2": -0.21689737,
+        "age_b3": -0.31397487,
+        "age_b4": -0.34776608,
+        "female": 0.01706972,
+        "eTIV_z": 0.06511124
+      },
+      "beta_sigma": {
+        "(Intercept)": -2.46484253,
+        "age_lin": -0.00963752,
+        "female": -0.00636497
+      },
+      "nu": -2.36583245,
+      "tau": "NA",
+      "n_train": 3157
+    },
+    "Hippocampal_tail": {
+      "roi": "Hippocampal_tail",
+      "family": "GG",
+      "mu_link": "log",
+      "sigma_link": "log",
+      "rhs_mu": "age_b1 + age_b2 + age_b3 + age_b4 + female + eTIV_z",
+      "beta_mu": {
+        "(Intercept)": 6.44642894,
+        "age_b1": -0.11129542,
+        "age_b2": -0.27902873,
+        "age_b3": -0.27267584,
+        "age_b4": -0.31469216,
+        "female": 0.02555924,
+        "eTIV_z": 0.05497664
+      },
+      "beta_sigma": {
+        "(Intercept)": -2.07181389,
+        "age_lin": 0.00986931,
+        "female": -0.03814782
+      },
+      "nu": -0.4582143,
+      "tau": "NA",
+      "n_train": 3157
+    },
+    "CA1_Sub_head": {
+      "roi": "CA1_Sub_head",
+      "family": "BCT",
+      "mu_link": "identity",
+      "sigma_link": "log",
+      "rhs_mu": "age_b1 + age_b2 + age_b3 + age_b4 + female + eTIV_z",
+      "beta_mu": {
+        "(Intercept)": 748.58184761,
+        "age_b1": -38.89090443,
+        "age_b2": -118.22110606,
+        "age_b3": -156.92103955,
+        "age_b4": -155.8941983,
+        "female": 6.0170639,
+        "eTIV_z": 57.58348378
+      },
+      "beta_sigma": {
+        "(Intercept)": -2.43481841,
+        "age_lin": 0.03601554,
+        "female": -0.05909784
+      },
+      "nu": 0.20447928,
+      "tau": 19.12754043,
+      "n_train": 3157
+    },
+    "CA1_Sub_body": {
+      "roi": "CA1_Sub_body",
+      "family": "GG",
+      "mu_link": "log",
+      "sigma_link": "log",
+      "rhs_mu": "age_b1 + age_b2 + age_b3 + age_b4 + female + eTIV_z",
+      "beta_mu": {
+        "(Intercept)": 6.00831445,
+        "age_b1": -0.06763888,
+        "age_b2": -0.18524683,
+        "age_b3": -0.23625944,
+        "age_b4": -0.26150647,
+        "female": 0.00890696,
+        "eTIV_z": 0.0619065
+      },
+      "beta_sigma": {
+        "(Intercept)": -2.38941032,
+        "age_lin": 0.01450343,
+        "female": 0.00014713
+      },
+      "nu": 0.19240231,
+      "tau": "NA",
+      "n_train": 3157
+    },
+    "Presubiculum_head": {
+      "roi": "Presubiculum_head",
+      "family": "GG",
+      "mu_link": "log",
+      "sigma_link": "log",
+      "rhs_mu": "age_b1 + age_b2 + age_b3 + age_b4 + female + eTIV_z",
+      "beta_mu": {
+        "(Intercept)": 4.96538198,
+        "age_b1": -0.03762402,
+        "age_b2": -0.13318709,
+        "age_b3": -0.25998106,
+        "age_b4": -0.30187205,
+        "female": 0.00039839,
+        "eTIV_z": 0.0779292
+      },
+      "beta_sigma": {
+        "(Intercept)": -2.26266806,
+        "age_lin": 0.03459772,
+        "female": -0.0106497
+      },
+      "nu": 0.56467541,
+      "tau": "NA",
+      "n_train": 3157
+    },
+    "Presubiculum_body": {
+      "roi": "Presubiculum_body",
+      "family": "GG",
+      "mu_link": "log",
+      "sigma_link": "log",
+      "rhs_mu": "age_b1 + age_b2 + age_b3 + age_b4 + female + eTIV_z",
+      "beta_mu": {
+        "(Intercept)": 5.13989488,
+        "age_b1": -0.11325881,
+        "age_b2": -0.20657451,
+        "age_b3": -0.3914542,
+        "age_b4": -0.47572418,
+        "female": 0.00724994,
+        "eTIV_z": 0.06307555
+      },
+      "beta_sigma": {
+        "(Intercept)": -2.12670621,
+        "age_lin": 0.03813807,
+        "female": -0.04958514
+      },
+      "nu": 1.61107544,
+      "tau": "NA",
+      "n_train": 3157
+    },
+    "CA4_DG_head": {
+      "roi": "CA4_DG_head",
+      "family": "BCT",
+      "mu_link": "identity",
+      "sigma_link": "log",
+      "rhs_mu": "age_b1 + age_b2 + age_b3 + age_b4 + female + eTIV_z",
+      "beta_mu": {
+        "(Intercept)": 310.39167715,
+        "age_b1": -18.25968136,
+        "age_b2": -48.77881145,
+        "age_b3": -56.18105351,
+        "age_b4": -55.68224536,
+        "female": 2.53594871,
+        "eTIV_z": 22.91692598
+      },
+      "beta_sigma": {
+        "(Intercept)": -2.32357188,
+        "age_lin": 0.05204437,
+        "female": -0.05158413
+      },
+      "nu": 0.1720653,
+      "tau": 47.83798434,
+      "n_train": 3157
+    },
+    "CA4_DG_body": {
+      "roi": "CA4_DG_body",
+      "family": "GG",
+      "mu_link": "log",
+      "sigma_link": "log",
+      "rhs_mu": "age_b1 + age_b2 + age_b3 + age_b4 + female + eTIV_z",
+      "beta_mu": {
+        "(Intercept)": 5.60558644,
+        "age_b1": -0.06498102,
+        "age_b2": -0.18234955,
+        "age_b3": -0.25013182,
+        "age_b4": -0.29724641,
+        "female": 0.02760881,
+        "eTIV_z": 0.06856282
+      },
+      "beta_sigma": {
+        "(Intercept)": -2.34360974,
+        "age_lin": -0.00336814,
+        "female": -0.01085934
+      },
+      "nu": -3.18510603,
+      "tau": "NA",
+      "n_train": 3157
+    },
+    "CA1_Sub_total": {
+      "roi": "CA1_Sub_total",
+      "family": "GG",
+      "mu_link": "log",
+      "sigma_link": "log",
+      "rhs_mu": "age_b1 + age_b2 + age_b3 + age_b4 + female + eTIV_z",
+      "beta_mu": {
+        "(Intercept)": 7.05575152,
+        "age_b1": -0.05932898,
+        "age_b2": -0.17798889,
+        "age_b3": -0.2285409,
+        "age_b4": -0.23744344,
+        "female": 0.00800572,
+        "eTIV_z": 0.07328172
+      },
+      "beta_sigma": {
+        "(Intercept)": -2.49659101,
+        "age_lin": 0.03859885,
+        "female": -0.05017621
+      },
+      "nu": 0.95222033,
+      "tau": "NA",
+      "n_train": 3157
+    },
+    "CA23DG_body": {
+      "roi": "CA23DG_body",
+      "family": "GG",
+      "mu_link": "log",
+      "sigma_link": "log",
+      "rhs_mu": "age_b1 + age_b2 + age_b3 + age_b4 + female + eTIV_z",
+      "beta_mu": {
+        "(Intercept)": 5.90855592,
+        "age_b1": -0.0583079,
+        "age_b2": -0.15556333,
+        "age_b3": -0.219714,
+        "age_b4": -0.24770731,
+        "female": 0.02094592,
+        "eTIV_z": 0.06827918
+      },
+      "beta_sigma": {
+        "(Intercept)": -2.30940579,
+        "age_lin": -0.04570396,
+        "female": 0.00943605
+      },
+      "nu": -4.32372197,
+      "tau": "NA",
+      "n_train": 3157
+    },
+    "CA3_CA4_total": {
+      "roi": "CA3_CA4_total",
+      "family": "GG",
+      "mu_link": "log",
+      "sigma_link": "log",
+      "rhs_mu": "age_b1 + age_b2 + age_b3 + age_b4 + female + eTIV_z",
+      "beta_mu": {
+        "(Intercept)": 6.22952783,
+        "age_b1": -0.05549108,
+        "age_b2": -0.13628615,
+        "age_b3": -0.17911079,
+        "age_b4": -0.18253267,
+        "female": 0.01079958,
+        "eTIV_z": 0.07413961
+      },
+      "beta_sigma": {
+        "(Intercept)": -2.36001459,
+        "age_lin": -0.02657467,
+        "female": -0.00329942
+      },
+      "nu": -2.95787677,
+      "tau": "NA",
+      "n_train": 3157
+    },
+    "Parasubiculum_unrel": {
+      "roi": "Parasubiculum_unrel",
+      "family": "GG",
+      "mu_link": "log",
+      "sigma_link": "log",
+      "rhs_mu": "age_b1 + age_b2 + age_b3 + age_b4 + female + eTIV_z",
+      "beta_mu": {
+        "(Intercept)": 4.23813132,
+        "age_b1": -0.01246543,
+        "age_b2": -0.00090539,
+        "age_b3": -0.11492002,
+        "age_b4": -0.09924098,
+        "female": -0.01635598,
+        "eTIV_z": 0.07982206
+      },
+      "beta_sigma": {
+        "(Intercept)": -1.81109029,
+        "age_lin": 0.09749347,
+        "female": -0.10486767
+      },
+      "nu": 0.98259674,
+      "tau": "NA",
+      "n_train": 3157
+    }
+  }
+}

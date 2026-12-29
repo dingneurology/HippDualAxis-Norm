@@ -1,0 +1,21 @@
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+*.pyc
+
+# Strictly exclude any local cohort data, raw neuroimaging tables, or outputs
+data_harmonized/
+data_ahba/
+results_*/
+figures/
+*.nii
+*.nii.gz
+*.mgz
+*.zip
+*.tar.gz
+*.xlsx
+*.docx
