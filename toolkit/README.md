@@ -1,6 +1,6 @@
-# HippDualAxis-Norm (v1.0.0)
+# HippDualAxis-Norm (v1.1.0)
 
-Standalone open-source scoring toolkit implementing the **amyloid-negative, intracranial-volume-adjusted dual-axis hippocampal subfield normative models** trained across ADNI, MCSA and HABS-HD (`N = 3,157` Aβ-negative cognitively unimpaired adults aged 30–96 yr; uniformly processed with **FreeSurfer v8.2.0** `recon-all` + `segmentHA_T1.sh`).
+Standalone open-source scoring toolkit implementing the **amyloid-negative, intracranial-volume-adjusted dual-axis hippocampal subfield normative models** trained across ADNI, MCSA and HABS-HD (`N = 3,157` Aβ-negative cognitively normal adults aged 30–94 yr; uniformly processed with **FreeSurfer v8.2.0** `recon-all` + `segmentHA_T1.sh`).
 
 ## Contents
 - `locked_gamlss_params_fs82.rds` / `.json`: Locked non-Gaussian GAMLSS (`GG`/`BCT`) parameters for all 14 bilateral ROIs, 7-ROI Mahalanobis `D_z` inverse covariance matrix, and cross-cohort frozen 11-feature `DualAxis` Ridge Cox prognostic weights.
